@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+  />
+  <title>My Book List</title>
+</head>
+<body>
+
+  <!-- 🔐 LOGIN -->
+  <div class="container mt-5" id="login-container">
+    <h2 class="text-center mb-4">Login</h2>
+    <form id="login-form" class="card p-4 shadow-sm">
+      <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+        <input type="text" id="username" class="form-control" required />
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" id="password" class="form-control" required />
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Login</button>
+    </form>
+  </div>
+
+  <!-- 📚 BOOK APP -->
+  <div class="container mt-5" id="app-container" style="display:none;">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2>My Book List</h2>
+      <button class="btn btn-outline-danger" onclick="logout()">Logout</button>
+    </div>
+
+    <form id="book-form" class="card p-4 shadow-sm mb-4">
+      <div class="mb-3">
+        <label for="title" class="form-label">Title</label>
+        <input type="text" id="title" class="form-control" />
+      </div>
+      <div class="mb-3">
+        <label for="author" class="form-label">Author</label>
+        <input type="text" id="author" class="form-control" />
+      </div>
+      <div class="mb-3">
+        <label for="isbn" class="form-label">ISBN#</label>
+        <input type="text" id="isbn" class="form-control" />
+      </div>
+      <button type="submit" class="btn btn-success w-100">Add Book</button>
+    </form>
+
+    <table class="table table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+          <th>ISBN</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="book-list"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
